@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Влада Говин — сайт-визитка</title>
+  <meta name="description" content="Сайт-визитка Влады Говин: эстетическая групповая гимнастика с 4 лет, английский язык, отличная учёба, LEGO, румбоксы и поделки." />
+  <meta name="theme-color" content="#fdf8f4" />
+  <meta property="og:title" content="Влада Говин — сайт-визитка" />
+  <meta property="og:description" content="Эстетическая гимнастика, английский, отличная учёба и творчество — LEGO, румбоксы, поделки." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" href="data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop stop-color='%238f72d6'/><stop offset='1' stop-color='%23e891ac'/></linearGradient></defs><rect width='64' height='64' rx='18' fill='url(%23g)'/><text x='32' y='46' font-family='Georgia,serif' font-style='italic' font-weight='700' font-size='42' text-anchor='middle' fill='white'>В</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <div class="bg-decor" aria-hidden="true">
+    <span class="blob blob--1"></span>
+    <span class="blob blob--2"></span>
+    <span class="blob blob--3"></span>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Основная навигация">
+      <a class="logo" href="#hero" aria-label="Влада Говин — на главную">
+        <span class="logo-mark" aria-hidden="true">В</span>
+        <span class="logo-text">Влада <strong>Говин</strong></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#gymnastics">Гимнастика</a></li>
+        <li><a href="#school">Учёба</a></li>
+        <li><a href="#creativity">Творчество</a></li>
+        <li><a class="nav-cta" href="#contact">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero container" id="hero" aria-label="Главное">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Сайт-визитка</p>
+        <h1 class="hero-title">Влада <span class="grad">Говин</span></h1>
+        <p class="hero-lead">Мне 12 лет. С четырёх лет занимаюсь эстетической групповой гимнастикой, учу английский, отлично учусь в школе и обожаю создавать красивые вещи своими руками.</p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="#about">Познакомиться</a>
+          <a class="btn btn--ghost" href="#creativity">Мои увлечения</a>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" data-delay="120" aria-hidden="true">
+        <div class="art-ring art-ring--1"></div>
+        <div class="art-ring art-ring--2"></div>
+
+        <div class="portrait-card">
+          <svg class="portrait-ribbon" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="ribbonGrad" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#f6b08f" />
+                <stop offset="1" stop-color="#8f72d6" />
+              </linearGradient>
+            </defs>
+            <path d="M22 168C42 96 84 40 118 68C146 92 96 132 130 152C156 166 172 126 180 98" stroke="url(#ribbonGrad)" stroke-width="9" stroke-linecap="round" />
+          </svg>
+          <span class="portrait-mono">В</span>
+          <p class="portrait-caption"><strong>Влада</strong>Говин · 12 лет</p>
+        </div>
+
+        <span class="chip chip--1">🤸‍♀️ Гимнастика</span>
+        <span class="chip chip--2">🇬🇧 English</span>
+        <span class="chip chip--3">🧱 LEGO</span>
+        <span class="chip chip--4">🏡 Румбоксы</span>
+        <span class="chip chip--5">✂️ Поделки</span>
+      </div>
+
+      <ul class="hero-stats reveal" data-delay="220">
+        <li class="stat">
+          <span class="stat-value">с 4 лет</span>
+          <span class="stat-label">занимаюсь эстетической групповой гимнастикой</span>
+        </li>
+        <li class="stat">
+          <span class="stat-value">9,9</span>
+          <span class="stat-label">средний балл в школе — учусь на отлично</span>
+        </li>
+        <li class="stat">
+          <span class="stat-value stat-value--word">English</span>
+          <span class="stat-label">учу и практикую английский язык</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ================= ОБО МНЕ ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Знакомство</p>
+          <h2>Немного <em>обо мне</em></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p class="about-lead">Меня зовут Влада Говин, мне 12 лет. Мои дни наполнены движением, учёбой и творчеством.</p>
+            <p>С четырёх лет я занимаюсь эстетической групповой гимнастикой — это красивый и непростой вид спорта, где важны грация, гибкость, чувство музыки и умение работать в команде.</p>
+            <p>В школе я отличница: мой средний балл — 9,9. Отдельное место в моей жизни занимает английский язык — мне нравится учить новые слова, читать и понимать речь.</p>
+            <p>А в свободное время я делаю то, что приносит радость: собираю LEGO и румбоксы, придумываю и мастерю разные поделки.</p>
+          </div>
+
+          <aside class="fact-card reveal" data-delay="120" aria-label="Коротко о главном">
+            <h3>Коротко о главном</h3>
+            <ul class="fact-list">
+              <li><span aria-hidden="true">🎂</span><span>Мне <strong>12 лет</strong></span></li>
+              <li><span aria-hidden="true">🤸‍♀️</span><span><strong>Эстетическая гимнастика</strong> — с 4 лет</span></li>
+              <li><span aria-hidden="true">🏅</span><span><strong>Отличница</strong>: средний балл 9,9</span></li>
+              <li><span aria-hidden="true">🇬🇧</span><span>Учу <strong>английский язык</strong></span></li>
+              <li><span aria-hidden="true">🧩</span><span><strong>LEGO</strong>, румбоксы и поделки</span></li>
+            </ul>
+          </aside>
+        </div>
+
+        <div class="pillars">
+          <article class="pillar reveal">
+            <span class="icon-badge icon-badge--lilac" aria-hidden="true">🤸‍♀️</span>
+            <h3>Движение</h3>
+            <p>Эстетическая гимнастика с 4 лет: пластика, ритм, музыка и командный дух.</p>
+          </article>
+          <article class="pillar reveal" data-delay="100">
+            <span class="icon-badge icon-badge--rose" aria-hidden="true">📚</span>
+            <h3>Знания</h3>
+            <p>Отличная учёба со средним баллом 9,9 и большой интерес к английскому языку.</p>
+          </article>
+          <article class="pillar reveal" data-delay="200">
+            <span class="icon-badge icon-badge--mint" aria-hidden="true">🎨</span>
+            <h3>Творчество</h3>
+            <p>LEGO, румбоксы и поделки: люблю придумывать и делать красивые вещи руками.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ГИМНАСТИКА ================= -->
+    <section class="band" id="gymnastics">
+      <div class="container band-grid">
+        <div class="sport-panel reveal" aria-hidden="true">
+          <svg class="ribbon" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 160C40 96 80 46 112 70C138 90 94 128 126 148C150 163 168 122 180 92" stroke="#fff" stroke-opacity="0.9" stroke-width="8" stroke-linecap="round" />
+          </svg>
+          <p class="sport-big">с&nbsp;4 <em>лет</em></p>
+          <p>занимаюсь эстетической групповой гимнастикой</p>
+          <div class="sport-tags">
+            <span>Грация</span>
+            <span>Гибкость</span>
+            <span>Ритм</span>
+            <span>Команда</span>
+          </div>
+        </div>
+
+        <div class="band-copy reveal" data-delay="120">
+          <p class="eyebrow">Спорт</p>
+          <h2>Эстетическая <em>гимнастика</em></h2>
+          <p>Я занимаюсь эстетической групповой гимнастикой с четырёх лет. Это вид спорта, в котором одинаково важны техника, артистизм и слаженность команды: каждое движение должно быть точным, красивым и попадать в музыку.</p>
+
+          <ul class="features">
+            <li class="feature">
+              <span class="icon-badge icon-badge--lilac" aria-hidden="true">🤸‍♀️</span>
+              <div>
+                <h3>Гибкость и пластика</h3>
+                <p>Каждое движение — плавное и выразительное.</p>
+              </div>
+            </li>
+            <li class="feature">
+              <span class="icon-badge icon-badge--rose" aria-hidden="true">🎵</span>
+              <div>
+                <h3>Ритм и музыка</h3>
+                <p>Учусь чувствовать музыку и двигаться с ней в одном настроении.</p>
+              </div>
+            </li>
+            <li class="feature">
+              <span class="icon-badge icon-badge--mint" aria-hidden="true">🤝</span>
+              <div>
+                <h3>Команда</h3>
+                <p>В групповом выступлении важна каждая — и я стараюсь не подводить команду.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= УЧЁБА ================= -->
+    <section class="section" id="school">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Учёба</p>
+          <h2>Школа и <em>английский</em></h2>
+        </div>
+
+        <div class="school-grid">
+          <div class="score-card reveal" aria-label="Средний балл 9,9">
+            <span class="score-badge">🏅 Отличница</span>
+            <div>
+              <p class="score-value">9,9</p>
+              <p class="score-caption">средний балл в школе</p>
+            </div>
+          </div>
+
+          <div class="school-cards">
+            <article class="info-card reveal" data-delay="100">
+              <span class="icon-badge icon-badge--rose" aria-hidden="true">🇬🇧</span>
+              <h3>Английский язык</h3>
+              <p>Занимаюсь английским языком с интересом: учу новые слова, читаю и тренирую понимание речи.</p>
+              <ul class="mini-tags" aria-label="Направления">
+                <li>Словарный запас</li>
+                <li>Чтение</li>
+                <li>Понимание речи</li>
+              </ul>
+            </article>
+
+            <article class="info-card reveal" data-delay="200">
+              <span class="icon-badge icon-badge--lilac" aria-hidden="true">📚</span>
+              <h3>Учёба в школе</h3>
+              <p>Учусь на отлично по всем предметам. Мне нравится узнавать новое, разбираться в сложных темах и доводить начатое до конца.</p>
+              <ul class="mini-tags" aria-label="Сильные стороны">
+                <li>Ответственность</li>
+                <li>Любознательность</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ТВОРЧЕСТВО ================= -->
+    <section class="section" id="creativity">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Творчество</p>
+          <h2>LEGO, румбоксы <em>и поделки</em></h2>
+          <p class="section-sub">В свободное время я люблю мастерить — это мой способ отдыхать, фантазировать и придумывать что-то новое.</p>
+        </div>
+
+        <div class="hobby-grid">
+          <article class="hobby-card hobby-card--lilac reveal">
+            <span class="hobby-icon" aria-hidden="true">🧱</span>
+            <h3>LEGO</h3>
+            <p>Собираю наборы LEGO и люблю придумывать собственные постройки — от уютных домиков до целых миров.</p>
+            <ul class="hobby-tags">
+              <li>Фантазия</li>
+              <li>Усидчивость</li>
+              <li>Точность</li>
+            </ul>
+          </article>
+
+          <article class="hobby-card hobby-card--peach reveal" data-delay="100">
+            <span class="hobby-icon" aria-hidden="true">🏡</span>
+            <h3>Румбоксы</h3>
+            <p>Собираю румбоксы — маленькие уютные комнаты в миниатюре, где всё продумано до мелочей.</p>
+            <ul class="hobby-tags">
+              <li>Внимание к деталям</li>
+              <li>Чувство стиля</li>
+            </ul>
+          </article>
+
+          <article class="hobby-card hobby-card--mint reveal" data-delay="200">
+            <span class="hobby-icon" aria-hidden="true">✂️</span>
+            <h3>Поделки</h3>
+            <p>Делаю поделки своими руками: украшения, открытки и милые вещицы из бумаги и других материалов.</p>
+            <ul class="hobby-tags">
+              <li>Воображение</li>
+              <li>Аккуратность</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= КОНТАКТЫ ================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <p class="eyebrow eyebrow--light">Контакты</p>
+          <h2>Буду рада <em>знакомству</em></h2>
+          <p class="contact-text">Хотите задать вопрос или просто сказать «привет»? Напишите мне — я обязательно отвечу.</p>
+
+          <!-- Замените e-mail и ссылку Telegram на реальные контакты -->
+          <div class="contact-links">
+            <a class="btn btn--light" href="mailto:hello@example.com">✉️ hello@example.com</a>
+            <a class="btn btn--outline-light" href="https://t.me/username" target="_blank" rel="noopener">Telegram</a>
+          </div>
+
+          <p class="contact-note">Я отвечаю, когда освобожусь от учёбы и тренировок, — поэтому, пожалуйста, наберитесь терпения 🙂</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Влада Говин · Сайт-визитка</p>
+      <p>Сделано с любовью <span aria-hidden="true">♡</span> <a href="#hero">Наверх ↑</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
